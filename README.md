@@ -114,6 +114,7 @@ These targets use the `replace` directive maintained by the sync script.
 
 | client-go | rbg-api | RBG | Preferred API version |
 |-----------|---------|-----|-----------------------|
+| v0.9.0 | v0.9.0 | [v0.9.0](https://github.com/sgl-project/rbg/releases/tag/v0.9.0) | v1alpha2 |
 | v0.9.0-alpha.6 | v0.9.0-alpha.6 | [v0.9.0-alpha.6](https://github.com/sgl-project/rbg/releases/tag/v0.9.0-alpha.6) | v1alpha2 |
 | v0.9.0-alpha.5 | v0.9.0-alpha.5 | [v0.9.0-alpha.5](https://github.com/sgl-project/rbg/releases/tag/v0.9.0-alpha.5) | v1alpha2 |
 | v0.9.0-alpha.4 | v0.9.0-alpha.4 | [v0.9.0-alpha.4](https://github.com/sgl-project/rbg/releases/tag/v0.9.0-alpha.4) | v1alpha2 |
